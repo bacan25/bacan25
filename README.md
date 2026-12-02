@@ -188,12 +188,11 @@ flowchart LR
 </details>
 
 <details open>
-<summary><b>🧠 Machine Learning & Games</b></summary>
+<summary><b>🎮 Games</b></summary>
 <br>
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| [**Netdecker-SupremIA**](https://github.com/bacan25/Netdecker-SupremIA) | Computer vision and ML to recognize and analyze Yu-Gi-Oh! decks | `TensorFlow` `Keras` `scikit-learn` `XGBoost` `PyGAD` |
 | [**Al Ritmo de las Leyendas**](https://github.com/bacan25/al_ritmo_de_las_leyendas) | 2D music game with a custom audio-synced level engine. 🏆 **Winner of Premio Huellas 2023** | `Unity` `C#` |
 | **CUTLAM** 🔒 | Multiplayer card game with a dedicated single-match server, built to scale on Unity Gaming Services | `Unity` `C#` `Networking` |
 
