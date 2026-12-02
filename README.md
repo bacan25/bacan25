@@ -22,6 +22,21 @@
 
 ---
 
+## ⭐ Featured: Shopify TCG platform (case study)
+
+My main work is private client code, so I documented it in a public case study: architecture, engineering decisions and **tested TypeScript samples** of the patterns I use.
+
+<a href="https://github.com/bacan25/shopify-tcg-platform-case-study"><b>→ shopify-tcg-platform-case-study</b></a>
+
+| | |
+|---|---|
+| Embedded Shopify app | ~120k lines of TypeScript · 42 feature modules · 86 routes · 59 models · ~30 scheduled jobs |
+| Custom POS | PIN roles, cash shifts, cash count, transfer reconciliation, every sale synced to a Shopify order |
+| Storefront | Liquid OS 2.0 theme, 400+ commits, App Proxy sections that degrade gracefully, CI/CD |
+| Ops | Slack bot with health-checked jobs, safe bulk actions (dry-run + plan fingerprint) |
+
+---
+
 ## 👨‍💻 About me
 
 ```yaml
@@ -146,7 +161,9 @@ flowchart LR
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| **TCG Catalog Manager** 🔒 | Embedded Shopify app: bulk set import, card data enrichment, pricing, SEO, and inventory | `React Router` `Prisma` `GraphQL Admin API` `Railway` |
+| **Master TCG App** 🔒 · [case study](https://github.com/bacan25/shopify-tcg-platform-case-study) | Embedded Shopify app (~120k lines TS): set import, enrichment, bulk pricing, SEO, multi-location inventory, MercadoLibre sync | `React Router` `Prisma` `PostgreSQL` `GraphQL Admin API` `Railway` |
+| **Custom POS** 🔒 · [case study](https://github.com/bacan25/shopify-tcg-platform-case-study#3-custom-point-of-sale) | In-store point of sale inside the app: PIN roles, shifts, cash count, tournaments; every sale becomes a Shopify order | `TypeScript` `Prisma` `GraphQL Admin API` |
+| **Slack Ops** 🔒 | Sales reports and live alerts on scheduled, health-checked jobs | `Node.js` `Slack API` `Google Sheets` `Railway` |
 | **El Rincón del Duelista** 🔒 | Custom Online Store 2.0 theme with App Proxy sections, gamification, and 3D CSS effects | `Liquid` `JavaScript` `Shopify CLI` `GitHub Actions` |
 | **Product Config App** 🔒 | Extension-only Shopify app and theme customization for a spirits store | `Shopify API` `Node.js` `App Extensions` |
 | **Price Automation** 🔒 | Pulls prices from TCGPlayer and YGOProDeck into Airtable with a 4-level fallback and a **99.7% match rate** | `Python` `Airtable API` `SQLite` |
@@ -184,7 +201,7 @@ flowchart LR
 
 <br>
 
-> 🔒 = private repository. Most of my professional work lives in private client repos, so the public ones here are personal and academic projects.
+> 🔒 = private repository. Most of my professional work lives in private client repos. The [case study](https://github.com/bacan25/shopify-tcg-platform-case-study) shows how it is built, with runnable code samples.
 
 ---
 
